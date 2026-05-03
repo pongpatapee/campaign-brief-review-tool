@@ -52,8 +52,8 @@ suggestions: list[str]
 
 **Config** (pydantic-settings, loaded from `.env`)
 ```python
-gemini_api_key: str
-model_name: str = "gemini-2.0-flash"
+llm_api_key: str
+model_name: str = "gemini-2.5-flash"
 ```
 
 ---
