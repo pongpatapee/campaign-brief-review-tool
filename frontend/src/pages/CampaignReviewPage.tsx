@@ -23,10 +23,13 @@ export default function CampaignReviewPage() {
   }
 
   return (
-    <div>
-      <h1>Campaign Brief Reviewer</h1>
+    <div className="page">
+      <header className="page-header">
+        <h1>Campaign Brief Reviewer</h1>
+        <p className="page-tagline">Paste a campaign brief and get an AI-powered score, weaknesses, and suggestions.</p>
+      </header>
       <BriefInput onSubmit={handleSubmit} loading={loading} />
-      {error && <p>{error}</p>}
+      {error && <p className="error-msg">{error}</p>}
       {review && <ReviewOutput review={review} />}
     </div>
   );
